@@ -75,3 +75,4 @@ They do. Register and coupler switches are mapped to the MIDI CC numbers shown i
 Pianoteq is a registered trademark of Modartt. Hohner and the instrument names referenced in this collection are trademarks of Matth. Hohner AG. This software package is not affiliated with, endorsed by, or sponsored by either company.
 
 <!-- m:49e0932e84 -->
+
